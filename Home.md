@@ -1,7 +1,8 @@
 Welcome to the SportsGo wiki!
 
-##On how to use GitHub:
-###pull from GitHub master branch
+## On how to use GitHub:
+
+### pull from GitHub master branch
 ```bash
 git pull origin master
 ```
