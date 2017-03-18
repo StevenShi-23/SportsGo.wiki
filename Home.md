@@ -19,3 +19,7 @@ git add .
 git commit -a -m "YOUR MESSAGE HERE"
 git push
 ```
+
+## On how to use android studio:
+### if cannot load modules after pull:
+delete the SportGo.iml files under the main project folder 
