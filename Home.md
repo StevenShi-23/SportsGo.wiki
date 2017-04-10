@@ -20,6 +20,11 @@ git commit -a -m "YOUR MESSAGE HERE"
 git push
 ```
 
+### Revert git push
+```bash
+git push -f origin ID_of_the_good_Commit:branch_name
+```
+
 ## On how to use android studio:
 ### if cannot load modules after pull:
 delete the SportGo.iml files under the main project folder 
